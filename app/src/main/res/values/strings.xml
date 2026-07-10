@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">SALMAN GUARD</string>
+    <string name="accessibility_description">SALMAN GUARD helps auto-erase blocked keywords instantly as you type them anywhere on the phone.</string>
+    <string name="admin_description">SALMAN GUARD protection to prevent unauthorized uninstallation of the application.</string>
+</resources>

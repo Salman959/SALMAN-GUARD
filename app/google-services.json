@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "891257834716",
+    "project_id": "salman-guard",
+    "storage_bucket": "salman-guard.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:891257834716:android:ab151bcb942af8a0b7f819",
+        "android_client_info": {
+          "package_name": "com.android.salmanguard"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAt8gLmBaVPS_MPF7paco7sU2f8UXEm4Uo"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

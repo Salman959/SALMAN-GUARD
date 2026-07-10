@@ -1,0 +1,6 @@
+<?xml version="1.0" encoding="utf-8"?>
+<device-admin xmlns:android="http://schemas.android.com/apk/res/android">
+    <uses-policies>
+        <!-- We do not need special policies like force-lock or wipe-data, just being an admin prevents easy uninstallation -->
+    </uses-policies>
+</device-admin>

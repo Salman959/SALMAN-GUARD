@@ -1,0 +1,6 @@
+{
+  "name": "SALMAN GUARD",
+  "description": "Automatic real-time keyguard protection app. Instantly erase blocked keywords as they are typed anywhere on the device.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
